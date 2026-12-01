@@ -12,7 +12,7 @@
     "update": false
   },
   "app.grain.camera": {
-    "version_less_than": "1.9",
+    "version_less_than": "2.6",
     "update": true
   }
 }
