@@ -1,26 +1,38 @@
 {
   "telescope100x.zoom.camera": {
     "force_update": true,
-    "update_below_version": "2.3",
-    "update": true,
-    "version_less_than": "2.3"
+    "update_below_version": "3.2"
   },
   "reze.microscope.zoomcamera": {
     "force_update": true,
-    "update_below_version": "3.5",
-    "update": true,
-    "version_less_than": "3.5"
+    "update_below_version": "3.6"
   },
   "app.biblequotes": {
     "force_update": false,
-    "update_below_version": "1.3",
-    "update": false,
-    "version_less_than": "1.3"
+    "update_below_version": "1.3"
   },
   "app.grain.camera": {
     "force_update": true,
-    "update_below_version": "2.6",
-    "update": true,
-    "version_less_than": "2.6"
+    "update_below_version": "2.6"
+  },
+  "app.magnifying.glass": {
+    "force_update": true,
+    "update_below_version": "2.0"
+  },
+  "app.nightvision.camera": {
+    "force_update": true,
+    "update_below_version": "1.7"
+  },
+  "app.fake.bank.balance.simulator": {
+    "force_update": true,
+    "update_below_version": "1.5"
+  },
+  "app.telescope.camera": {
+    "force_update": true,
+    "update_below_version": "1.7"
+  },
+  "app.fake.food.delivery": {
+    "force_update": true,
+    "update_below_version": "1.2.4"
   }
 }
